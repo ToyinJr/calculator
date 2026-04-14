@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <script
+      src="https://kit.fontawesome.com/7bb4f10b78.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body>
+    <div class="min-h-screen bg-slate-500 py-10">
+      <!-- Calculator body  -->
+      <div
+        class="calc flex flex-col gap-4 border-2 rounded-lg border-black p-4 mx-auto lg:w-1/4 w-1/2 bg-linear-to-b from-emerald-400 to-violet-600"
+      >
+        <!-- Logo  -->
+        <p class="text-white md:text-2xl text-right">
+          <i class="fa-solid fa-t"></i>
+          <i class="fa-solid fa-o"></i>
+          <i class="fa-solid fa-y"></i>
+          <i class="fa-solid fa-i"></i>
+          <i class="fa-solid fa-n"></i>
+          <i class="fa-solid fa-j"></i>
+          <i class="fa-solid fa-r"></i>
+        </p>
+
+        <!-- screen body  -->
+        <div class="relative bg-linear-to-r from-pink-400 to-purple-500 border-2 rounded-lg p-4">
+          <!-- Screen  -->
+          <div class="screen flex justify-between gap-4 border-black h-24">
+            <p id="nums" class="text-2xl md:text-4xl items-start"></p>
+            <p
+              id="result"
+              class="text-3xl md:text-6xl font-bold place-self-end absolute bottom-0 right-0 text-white"
+            ></p>
+          </div>
+        </div>
+
+        <!-- Row 1  -->
+        <div class="btnRow1 grid grid-cols-4 gap-2">
+          <button class="bg-orange-400 p-2 md:px-4 rounded-sm" value="AC" id="clr">
+            <i class="fa-solid fa-trash"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="C" id="erase">
+            <i class="fa-solid fa-backward"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="%" id="mod">
+            <i class="fa-solid fa-percent"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="/" id="div">
+            <i class="fa-solid fa-divide"></i>
+          </button>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="btnRow2 grid grid-cols-4 gap-2">
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="7" id="seven">
+            <i class="fa-solid fa-7"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="8" id="eight">
+            <i class="fa-solid fa-8"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="9" id="nine">
+            <i class="fa-solid fa-9"></i>
+          </button>
+
+          <button class="bg-blue-800 p-2 md:px-4 rounded-sm" value="*" id="mul">
+            <i class="fa-solid fa-xmark"></i>
+          </button>
+        </div>
+
+        <!-- Row 3  -->
+        <div class="btnRow3 grid grid-cols-4 gap-2">
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="4" id="four">
+            <i class="fa-solid fa-4"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="5" id="five">
+            <i class="fa-solid fa-5"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="6" id="six">
+            <i class="fa-solid fa-6"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="-" id="min">
+            <i class="fa-solid fa-minus"></i>
+          </button>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="btnRow4 grid grid-cols-4 gap-2">
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="1" id="one">
+            <i class="fa-solid fa-1"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="2" id="two">
+            <i class="fa-solid fa-2"></i>
+          </button>
+
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="3" id="three">
+            <i class="fa-solid fa-3"></i>
+          </button>
+
+          <button class="bg-blue-800 p-2 md:px-4 rounded-sm" value="+" id="plus">
+            <i class="fa-solid fa-plus"></i>
+          </button>
+        </div>
+
+        <!-- Row 5  -->
+        <div class="btnRow5 grid grid-cols-2 gap-2">
+          <button class="bg-slate-400 p-2 md:px-4 rounded-sm" value="0" id="zero">
+            <i class="fa-solid fa-0"></i>
+          </button>
+
+          <button class="bg-blue-800 p-2 md:px-4 rounded-sm" value="=" id="equals">
+            <i class="fa-solid fa-equals"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
