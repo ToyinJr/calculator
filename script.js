@@ -74,6 +74,7 @@ numsArray.forEach((btn) => {
 
 //evaluate the string
 let evaluate = "";
+result.innerHTML = 0;
 
 let finalEval = (e) => {
   console.log(e.currentTarget.value);
@@ -102,6 +103,6 @@ clr.addEventListener("click", (e) => {
   operation = "";
   evaluate = "";
   nums.innerHTML = null;
-  result.innerHTML = null;
+  result.innerHTML = 0;
   console.log(`cleared, current operating string is ${operation}`);
 });
