@@ -24,6 +24,12 @@ let erase = document.querySelector("#erase");
 let clr = document.querySelector("#clr");
 let equals = document.querySelector("#equals");
 
+let allArray = [one, two, three, four, five, six, seven, eight, nine, zero, plus, min, div, mul, mod, erase, clr, equals];
+
+allArray.forEach((btn) => {
+  btn.style.cursor = "pointer";
+})
+
 let operation = "";
 operation.innerHTML = 0;
 
@@ -37,6 +43,7 @@ let dispNumber = (e) => {
   );
   return operation;
 };
+
 
 numsArray.forEach((btn) => {
   btn.addEventListener("click", dispNumber)
